@@ -25,18 +25,21 @@ npm i kysely-pglite-dialect kysely @electric-sql/pglite
 Init Kysely like:
 
 ```typescript
-import { Kysely } from "kysely"
-import { PGlite } from "@electric-sql/pglite"
-import { PGliteDialect } from "kysely-pglite-dialect"
+import { Kysely } from "kysely";
+import { PGlite } from "@electric-sql/pglite";
+import { PGliteDialect } from "kysely-pglite-dialect";
 
 const db = new Kysely<{
-  pglite_test_table: { id: Generated<number>; data: string }
+  pglite_test_table: { id: Generated<number>; data: string };
 }>({
   dialect: new PGliteDialect(new PGlite()),
-})
+});
 ```
 
 # Changelog
+
+- 1.5.0
+  - Support PGlite 0.6 and above (0.x)
 
 - 1.4.0
   - Support PGlite 0.5
